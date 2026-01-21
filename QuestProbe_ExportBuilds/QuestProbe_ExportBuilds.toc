@@ -1,0 +1,9 @@
+## Interface: 110005, 120000
+## Title: QuestProbe (ExportBuilds Store)
+## Notes: Holds the results of /qprobe exportbuilds in a separate SavedVariables file.
+## Author: YourName
+## Version: 1.14.5
+
+## SavedVariables: QuestProbeExportBuilds, QuestProbeExportBuildsSharded
+
+QuestProbe_ExportBuilds.lua

@@ -1,0 +1,10 @@
+# Interface: 110005, 120000
+## Title: QuestProbe
+## Notes: Quest investigation tools.
+## Author: YourName
+## Version: 1.14.5
+
+## RequiredDeps: QuestProbe_ExportBuilds
+## SavedVariables: QuestProbeIndex
+
+QuestProbe.lua

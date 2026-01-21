@@ -1,0 +1,10 @@
+## Interface: 110000, 120000
+## Title: QuestProbe Shard 020001-040000
+## Notes: SavedVariables for quests 20001..40000
+## Author: You
+## Version: 1.14.5-sharded-full
+## LoadOnDemand: 1
+## SavedVariables: QuestProbeDB_020001_040000
+## X-QuestProbe-Range: 20001-40000
+
+Shard.lua
